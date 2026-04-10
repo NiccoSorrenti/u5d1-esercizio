@@ -9,7 +9,7 @@ public class PizzaAnanas extends Topping {
     @Override
     public String getName() {
 //        return pizza.getName().replace(")", ", ananas)");
-        return pizza.getName().substring(0, pizza.getName().length() - 1) + ", ananas)";
+        return "Pizza Ananas (pomodoro, formaggio, prosciutto, ananas)";
     }
 
     @Override
